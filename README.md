@@ -31,9 +31,9 @@ Open the local URL printed by Vite to use the app.
 
 ## Routes
 
-- `/login` — sign-in screen
-- `/register` — registration screen
-- `/planner` — itinerary and budget planner
+- `/login` - sign-in screen
+- `/register` - registration screen
+- `/planner` - itinerary and budget planner
 
 ## Current limitations
 
